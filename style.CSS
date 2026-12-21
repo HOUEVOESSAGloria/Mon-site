@@ -1,0 +1,120 @@
+body {   
+ font-family: Arial;   
+ background-color: #f2f2f2;   
+ padding: 20px;
+
+  }
+ input {   
+ padding: 10px;  
+ margin: 5px; 
+
+ }
+ button {   
+  
+ background-color:blue; 
+ color: white;  
+ border-radius: 15px; 
+ cursor: pointer;
+ }
+
+footer {
+    color: rgb(33, 145, 160);
+    text-align: center;
+    background-color:powderblue;
+}
+body {
+    background-image: url(320412.jpg);
+    text-align: left;
+    color: rgb(20, 20, 82);
+    background:blue;
+    border: 45pcx;
+    border-color: black;
+    border: 45pcx;
+    
+}
+
+#nom {
+    width: 40%;
+     border-radius: 15px;
+}
+#prenom {
+    width: 40%;
+      border-radius: 15px;
+}
+#sexe {
+    width: 40%;
+      border-radius: 15px;
+}
+#nationalité {
+width: 40%;
+  border-radius: 15px;
+}
+#née {
+    width: 40%;
+      border-radius: 15px;
+}
+#age {
+    width: 40%;
+      border-radius: 15px;
+}
+#lieux {
+    width: 40%;
+      border-radius: 15px;
+}
+table {
+    border-collapse:collapse ;
+    width: 2px;
+    height: 10px;
+}
+th,td {
+    padding: 4px;
+    border: 2px solid black;
+    text-align: center;
+    background-color: darkorchid;
+    font-style: 13px;
+   }
+   #GI {
+    display: flex;
+    gap: 70px;
+border: 50px;
+text-align: center;
+   }
+   #Gl {
+   background-color: white;
+    border-radius: 20px;
+    width: 60%;
+   }
+  td {
+    color: black;
+width: 20%;
+height: 20%;
+background-color: #fff;
+  } 
+  #Su {
+       background: rgb(160, 42, 42);
+  }
+#ok {
+    background: blue; 
+    width: 49%; 
+}
+#An {
+   background:rgb(20, 20, 82);  
+}
+#En {
+       background:rgb(20, 20, 82);  
+}
+#Mo {
+       background:rgb(20, 20, 82);  
+}
+#GE {
+    color: white;
+}
+
+#SS {
+    background-color: rgb(12, 85, 85);
+}
+
+#XE {
+    width: 20px;
+   height: 20px; 
+}
